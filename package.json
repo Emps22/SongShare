@@ -1,0 +1,10 @@
+{
+  "name": "suno-share",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Upload Suno songs and get a shareable link",
+  "dependencies": {
+    "@netlify/blobs": "^11.1.12"
+  }
+}

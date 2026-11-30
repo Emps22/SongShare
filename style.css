@@ -1,0 +1,26 @@
+:root{--bg:#0d0b14;--card:#17141f;--line:#2a2535;--text:#f3effa;--muted:#9b93ab;--a:#ff5c8a;--b:#ffb347}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;background:radial-gradient(1200px 600px at 20% -10%,#2a1530 0,transparent 60%),radial-gradient(900px 500px at 110% 110%,#2b1d10 0,transparent 60%),var(--bg);color:var(--text);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.card{width:100%;max-width:520px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:32px;box-shadow:0 20px 60px #0008}
+.center{text-align:center}
+h1{margin:.4em 0 .2em;font-size:1.6rem;line-height:1.2;word-break:break-word}
+.muted{color:var(--muted);margin:.2em 0}
+.btn{display:inline-block;border:0;cursor:pointer;padding:12px 20px;border-radius:999px;font:600 15px system-ui,sans-serif;color:#1a0f12;background:linear-gradient(90deg,var(--a),var(--b));text-decoration:none}
+.btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
+.btn:disabled{opacity:.5;cursor:default}
+.row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.bar{height:8px;background:var(--line);border-radius:99px;overflow:hidden;margin:12px 0}
+.bar>div{height:100%;width:0;background:linear-gradient(90deg,var(--a),var(--b));transition:width .2s}
+audio{width:100%;margin-top:16px}
+.disc{width:150px;height:150px;margin:0 auto 6px;border-radius:50%;background:repeating-radial-gradient(circle,#222 0 2px,#111 2px 5px);position:relative;box-shadow:0 0 0 3px #0005}
+.disc .hole{position:absolute;inset:50px;border-radius:50%;background:linear-gradient(135deg,var(--a),var(--b))}
+.disc .hole::after{content:"";position:absolute;inset:20px;border-radius:50%;background:var(--card)}
+.spin{animation:spin 3s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.drop{border:2px dashed var(--line);border-radius:16px;padding:34px 16px;text-align:center;cursor:pointer;transition:.15s}
+.drop.over,.drop:hover{border-color:var(--a);background:#ff5c8a0d}
+label{display:block;font-size:13px;color:var(--muted);margin:16px 0 6px}
+input[type=text],input[type=password]{width:100%;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:#0f0d16;color:var(--text);font-size:15px}
+.result{margin-top:20px;padding:16px;border-radius:14px;background:#0f0d16;border:1px solid var(--line)}
+.result input{font-family:ui-monospace,monospace;font-size:14px}
+.err{color:#ff7b7b}
+.foot{margin-top:22px;font-size:14px}.foot a{color:var(--muted)}
